@@ -2,7 +2,7 @@
 # Build from the repository root: docker build -f deploy/Dockerfile .
 
 # Cross-compiled on the build machine instead of emulating the target, which is much faster.
-FROM --platform=$BUILDPLATFORM golang:1.27.4 AS server
+FROM --platform=$BUILDPLATFORM golang:1.27.5 AS server
 ARG TARGETOS
 ARG TARGETARCH
 ARG VERSION=dev
